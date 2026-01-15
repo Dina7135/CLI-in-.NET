@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\fib1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5CCD3AF-CA42-4A58-8BF3-EB631C34A48D}|fib1\\fib1.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\fib1\\fib1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5CCD3AF-CA42-4A58-8BF3-EB631C34A48D}|fib1\\fib1.csproj|solutionrelative:fib1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\fib1\\fib1\\Program.cs",
+              "RelativeDocumentMoniker": "fib1\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\fib1\\fib1\\Program.cs",
+              "RelativeToolTip": "fib1\\Program.cs",
+              "ViewState": "AQIAAIAAAAAAAAAAAAAYwKMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:03:38.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
